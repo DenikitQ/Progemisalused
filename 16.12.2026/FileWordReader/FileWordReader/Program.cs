@@ -20,7 +20,8 @@
                     while (sr.EndOfStream == false)
                     {
                         line = sr.ReadLine();
-                        Console.WriteLine(line + " " + line.Length);
+                        count++;
+                        Console.WriteLine( count + " " +line + " " + line.Length);
                     }
                 }
             }
