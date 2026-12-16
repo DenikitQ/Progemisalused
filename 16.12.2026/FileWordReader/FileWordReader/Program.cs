@@ -21,13 +21,15 @@
                     {
                         line = sr.ReadLine();
                         count++;
-                        Console.WriteLine( count + " " +line + " " + line.Length);
+                        Console.WriteLine(count + " " +line + " " + line.Length);
                     }
+                    sr.Close();
                 }
             }
             catch (Exception e)
             {
-
+                Console.WriteLine("Faili ei saa lugeda");
+                Console.WriteLine(e.Message);
                 throw;
             }
         }
